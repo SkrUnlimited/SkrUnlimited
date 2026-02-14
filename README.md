@@ -10,9 +10,9 @@
 
 ## 🧠 About Me
 
-I specialize in developing advanced systems and plugins for **Unturned**, focused on performance, stability, and immersive roleplay mechanics.
+I create plugins and custom systems for Unturned, especially for roleplay servers.
 
-All my projects are tested and refined inside a live production server environment, ensuring real gameplay impact and reliability.
+I usually test everything on my own live server and keep improving the systems based on how players actually use them.
 
 ---
 
